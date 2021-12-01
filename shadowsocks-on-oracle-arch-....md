@@ -12,4 +12,4 @@ SELINUX=disabled
 #重启服务器
 reboot 
 #查看BBR开启是否成功
-lsmod |grep bbr
+lsmod | grep bbr
