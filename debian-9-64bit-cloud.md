@@ -21,6 +21,10 @@ apt search linux-image | grep cloud-amd64
 apt install linux-image-4.19-cloud-amd64
 
 
+apt update
+
+apt install linux-image-cloud-amd64
+
 查看内核：
 
 uname -r
