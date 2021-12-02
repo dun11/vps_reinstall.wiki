@@ -21,6 +21,24 @@
 
 
 
+
+Turn on:
+
+# echo "net.core.default_qdisc=fq" >> /etc/sysctl.conf
+# echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf
+# sysctl -p
+# sysctl net.ipv4.tcp_available_congestion_control
+# sysctl net.ipv4.tcp_congestion_control
+Enable It:
+
+# echo "net.core.default_qdisc=fq" >> /etc/sysctl.d/tcp-bbr.conf
+# echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.d/tcp-bbr.conf
+Check:
+
+ lsmod | grep bbr
+
+
+
 甲骨文Oracle Cloud 一键脚本： 允许SSH 使用 root 和 密码 登录
 
 `#!/bin/bash`
