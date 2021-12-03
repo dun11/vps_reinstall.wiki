@@ -1,3 +1,6 @@
+Based on #Oracle VPS #Arch #Shadowsocks
+
+
 ##### Change VPS OS from Oracle to Arch (or Debian)
 [Tested VPS Providers · Wiki · Timothy Redaelli / vps2arch · GitLab](https://gitlab.com/drizzt/vps2arch/-/wikis/Tested-VPS-Providers)
 
