@@ -14,6 +14,11 @@ Oracle Cloud|Oracle Linux 8.0 (x86_64)|Supported
     ./vps2arch
 
 ###### Enable BBR
+
+~~_为内核加载 bbr 模块_~~
+
+~~_`echo "tcp_bbr" > /etc/modules-load.d/modules.conf`_~~
+
 ```
 # 为内核加载 bbr 模块
 echo "tcp_bbr" > /etc/modules-load.d/modules.conf
