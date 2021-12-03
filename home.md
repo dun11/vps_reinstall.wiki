@@ -48,7 +48,7 @@ lsmod | grep bbr
   "server":["::0","0.0.0.0"],
   "server_port":8388,
   "encryption_method":"chacha20-ietf-poly1305",
-  "password":"ExamplePassword",
+  "password":"ciphercode",
   "mode":"tcp_and_udp",
   "fast_open":false
 }
