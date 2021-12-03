@@ -1,6 +1,5 @@
 Based on #Oracle VPS #Arch #Shadowsocks
 
-
 ##### Change VPS OS from Oracle to Arch (or Debian)
 [Tested VPS Providers · Wiki · Timothy Redaelli / vps2arch · GitLab](https://gitlab.com/drizzt/vps2arch/-/wikis/Tested-VPS-Providers)
 
@@ -57,6 +56,6 @@ lsmod | grep bbr
 ###### clash config.json
 ```
 proxies:
-  - {name: name,type: ss,server: server.com,port: 8388,cipher: chacha20-ietf-poly1305,password: "ciphercode",udp: true}
+  - {name: PROXY,type: ss,server: aaa.com,port: 8388,cipher: chacha20-ietf-poly1305,password: "ciphercode",udp: true}
 ```
 
