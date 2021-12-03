@@ -1,6 +1,5 @@
 `vi /etc/ssh/sshd_config`
 
-Port 60022
 
 `mv /etc/apt/sources.list /etc/apt/sources.list.master`
 
