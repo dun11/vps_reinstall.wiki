@@ -55,6 +55,8 @@ lsmod | grep bbr
 ```
 
 ###### clash config.json
-
-
+```
+proxies:
+  - {name: name,type: ss,server: server.com,port: 8388,cipher: chacha20-ietf-poly1305,password: "ciphercode",udp: true}
+```
 
