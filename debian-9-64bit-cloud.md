@@ -1,9 +1,4 @@
-`vi /etc/ssh/sshd_config`
 
-
-`mv /etc/apt/sources.list /etc/apt/sources.list.master`
-
-`vi /etc/apt/sources.list`
 
 [https://wiki.debian.org/LTS/Using](https://wiki.debian.org/LTS/Using)
 
