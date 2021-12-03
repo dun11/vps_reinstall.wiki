@@ -40,7 +40,7 @@ lsmod | grep bbr
 ###### install shadowsocks on arch
 `pacman -S shadowsocks-libev`
 
-###### Edit the configuration file on arch
+###### Edit the DEFAULT configuration on arch
 `vi /etc/shadowsocks-libev/config.json`
 ```
 {
@@ -51,6 +51,17 @@ lsmod | grep bbr
   "mode":"tcp_and_udp",
   "fast_open":false
 }
+```
+
+###### Start the service
+
+```
+# Start the service
+vi /usr/lib/systemd/system/shadowsocks-libev-server@.service
+# config file to "/etc/shadowsocks-libev/config.json"
+
+systemctl enable shadowsocks-libev-server@..service
+systemctl status shadowsocks-libev-server@..service
 ```
 
 ###### clash config.json
