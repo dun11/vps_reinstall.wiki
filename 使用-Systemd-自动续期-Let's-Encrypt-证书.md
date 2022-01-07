@@ -15,7 +15,8 @@ ExecStartPost=/bin/systemctl reload nginx.service
 
 然后添加一个 systemd timer 来定时触发这个服务：
 
-$ sudo vim /etc/systemd/system/letsencrypt.timer
+`vi /etc/systemd/system/letsencrypt.timer`
+````
 [Unit]
 Description=Daily renewal of Let's Encrypt's certificates
 
@@ -25,9 +26,12 @@ Persistent=true
 
 [Install]
 WantedBy=timers.target
+````
 
 启动服务，开启 timer：
 
-$ sudo systemctl enable letsencrypt.timer
-$ sudo systemctl start letsencrypt.timer
+`systemctl enable letsencrypt.timer`
+
+`sudo systemctl start letsencrypt.timer`
+
 可以通过命令 systemctl list-timers 来查看 systemd 所有的定时服务。
