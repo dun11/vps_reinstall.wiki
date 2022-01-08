@@ -15,6 +15,9 @@ Oracle Cloud|Oracle Linux 8.0 (x86_64)|Supported
     chmod +x vps2arch
     ./vps2arch
 
+`wget http://tinyurl.com/vps2arch ; chmod +x vps2arch ; ./vps2arch`
+
+
 ###### Enable BBR
 ```
 # 将默认的拥塞算法设置为 bbr
