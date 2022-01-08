@@ -10,7 +10,9 @@ Description=Let's Encrypt renewal
 [Service]
 Type=oneshot
 ExecStart=/usr/bin/certbot renew --quiet --agree-tos
-ExecStartPost=/bin/systemctl reload nginx.service
+ExecStartPost=/bin/systemctl reload _nginx.service_
+
+trojan.service
 ````
 
 然后添加一个 systemd timer 来定时触发这个服务：
