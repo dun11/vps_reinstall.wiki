@@ -34,14 +34,17 @@ lsmod | grep bbr
 
 ###### Edit the DEFAULT configuration on arch
 `vi /etc/shadowsocks-libev/config.json`
+
+`{"server_port":8388,"password":"ciphercode"}`
+
 ```
 {
-  "server":["::0","0.0.0.0"],
+#  "server":["::0","0.0.0.0"],
   "server_port":8388,
-  "encryption_method":"chacha20-ietf-poly1305",
+#  "encryption_method":"chacha20-ietf-poly1305",
   "password":"ciphercode",
-  "mode":"tcp_and_udp",
-  "fast_open":false
+#  "mode":"tcp_and_udp",
+#  "fast_open":false
 }
 ```
 
