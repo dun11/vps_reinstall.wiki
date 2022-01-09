@@ -5,6 +5,16 @@
 `vi /etc/systemd/system/letsencrypt.service`
 
 `vi /etc/systemd/system/certbot.service`
+```
+[Unit]
+Description=Weekly certbot renewal
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/certbot renew --quiet --agree-tos
+ExecStartPost=/bin/systemctl reload nginx.service
+```
+
 ````
 [Unit]
 Description=Let's Encrypt renewal
