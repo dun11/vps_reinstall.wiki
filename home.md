@@ -41,8 +41,10 @@ net.ipv4.tcp_congestion_control = bbr
 
 
 `vi /etc/sysctl.d/40-ipv6.conf`
-
-`net.ipv6.conf.all.autoconf=0`
+```
+net.ipv6.conf.all.autoconf=0
+net.ipv6.conf.all.accept_ra=0
+```
 
 ###### install shadowsocks on arch
 `pacman -S shadowsocks-libev`
