@@ -19,9 +19,8 @@ Oracle Cloud|Oracle Linux 8.0 (x86_64)|Supported
 
 
 ###### Enable BBR
+`vi /etc/sysctl.d/bbr.conf`
 ```
-# 将默认的拥塞算法设置为 bbr
-vi /etc/sysctl.d/bbr.conf
 net.core.default_qdisc = fq
 net.ipv4.tcp_congestion_control = bbr
 
