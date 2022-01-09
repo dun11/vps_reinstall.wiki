@@ -27,6 +27,8 @@ When you are finished with your post-installation, you'll need to reboot the VM 
 
 Then you'll be able to connect to your VM using SSH and to login using your old root password (or "vps2arch" if you didn't have a root password).
 ```
+pacman -S vi
+vi /etc/hostname
 
 ###### Enable BBR
 `vi /etc/sysctl.d/bbr.conf`
