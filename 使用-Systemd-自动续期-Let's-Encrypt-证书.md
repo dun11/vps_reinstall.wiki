@@ -61,11 +61,6 @@ WantedBy=timers.target
 
 `systemctl enable letsencrypt.timer`
 
-`systemctl start letsencrypt.timer`
-
-
 `systemctl enable certbot.timer`
 
-`systemctl start letsencrypt.timer`
-
-可以通过命令 systemctl list-timers 来查看 systemd 所有的定时服务。
+可以通过命令 `systemctl list-timers` 来查看 systemd 所有的定时服务。
