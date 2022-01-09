@@ -31,13 +31,18 @@ pacman -S vi
 vi /etc/hostname
 
 ###### Enable BBR
-`vi /etc/sysctl.d/bbr.conf`
+`vi /etc/sysctl.d/tcp_bbr.conf`
 ```
 net.core.default_qdisc = fq
 net.ipv4.tcp_congestion_control = bbr
 ```
 ###### 查看BBR开启是否成功
 `lsmod | grep bbr`
+
+
+`vi /etc/sysctl.d/40-ipv6.conf`
+
+`net.ipv6.conf.all.autoconf=0`
 
 ###### install shadowsocks on arch
 `pacman -S shadowsocks-libev`
