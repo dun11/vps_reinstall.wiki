@@ -23,10 +23,9 @@ Oracle Cloud|Oracle Linux 8.0 (x86_64)|Supported
 ```
 net.core.default_qdisc = fq
 net.ipv4.tcp_congestion_control = bbr
-
-#查看BBR开启是否成功
-lsmod | grep bbr
 ```
+###### 查看BBR开启是否成功
+`lsmod | grep bbr`
 
 ###### install shadowsocks on arch
 `pacman -S shadowsocks-libev`
