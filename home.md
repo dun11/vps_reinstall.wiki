@@ -48,6 +48,46 @@ net.ipv6.conf.eth0.autoconf = 0
 net.ipv6.conf.eth0.accept_ra = 0
 ```
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Disable functionality
+Adding to the kernel line disables the whole IPv6 stack, which is likely what you want if you are experiencing issues. See Kernel parameters for more information. ipv6.disable=1
+
+Alternatively, adding instead will keep the IPv6 stack functional but will not assign IPv6 addresses to any of your network devices. ipv6.disable_ipv6=1
+
+One can also avoid assigning IPv6 addresses to specific network interfaces by adding the following sysctl configuration to : /etc/sysctl.d/40-ipv6.conf
+
+# Disable IPv6
+net.ipv6.conf.all.disable_ipv6 = 1
+net.ipv6.conf.nic0.disable_ipv6 = 1
+...
+net.ipv6.conf.nicN.disable_ipv6 = 1
+Restart the unit to apply the configuration changes. systemd-sysctl.service
+
+Note that you must list all of the targeted interfaces explicitly, as disabling does not apply to interfaces that are already "up" when sysctl settings are applied. all.disable_ipv6
+
+Note: If disabling IPv6 via sysctl, you should comment out the IPv6 hosts in your . Otherwise there could be some connection errors because hosts are resolved to their IPv6 address which is not reachable./etc/hosts
+
+
+
+
+
+
+
+
 ###### install shadowsocks on arch
 `pacman -S shadowsocks-libev`
 
