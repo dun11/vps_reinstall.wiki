@@ -16,9 +16,17 @@ Oracle Cloud|Oracle Linux 8.0 (x86_64)|Supported
     ./vps2arch
 
 `wget http://tinyurl.com/vps2arch ; chmod +x vps2arch ; ./vps2arch`
+```
+Hi,
+your VM has successfully been reimaged with Arch Linux.
+
+This script configured grub as bootloader and systemd-networkd for networking.
 
 When you are finished with your post-installation, you'll need to reboot the VM the rough way:
 # sync ; reboot -f
+
+Then you'll be able to connect to your VM using SSH and to login using your old root password (or "vps2arch" if you didn't have a root password).
+```
 
 ###### Enable BBR
 `vi /etc/sysctl.d/bbr.conf`
