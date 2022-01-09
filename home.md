@@ -17,6 +17,8 @@ Oracle Cloud|Oracle Linux 8.0 (x86_64)|Supported
 
 `wget http://tinyurl.com/vps2arch ; chmod +x vps2arch ; ./vps2arch`
 
+When you are finished with your post-installation, you'll need to reboot the VM the rough way:
+# sync ; reboot -f
 
 ###### Enable BBR
 `vi /etc/sysctl.d/bbr.conf`
